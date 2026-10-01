@@ -6,7 +6,7 @@ Impacto nos RNF: Define a necessidade de controle de concorrência e escalabilid
 ## 2. Picos de Acesso e Resultados em Tempo Real 
 Durante a abertura das inscrições e ao longo do evento, estarão milhares de pessoas a acessar ao site ao mesmo tempo. A consulta das tabelas e resultados dos torneios tem de carregar sem atrasos (máximo 2 segundos) e o servidor não pode ir abaixo. 
 Impacto nos RNF: Define os requisitos de desempenho, tempo de resposta e disponibilidade. 
-##3. Login Obrigatório da Universidade (SSO) 
+## 3. Login Obrigatório da Universidade (SSO) 
 Os alunos e funcionários têm que entrar com a conta da Universidade para comprovar que pertencem à instituição e ter direito à inscrição gratuita. 
 Impacto nos RNF: Definir os requisitos de autenticação e integração com sistemas externos. 
 ## 4. Pagamentos para Participantes Externos
